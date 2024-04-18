@@ -18,16 +18,22 @@ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST AP
 
 College: Core web vitals
 
-Analyseren:
+Analyseren: Github
 
-Deeltaak: Break the web
+Ontwerpen: UML diagram
+
+Ontwerpen: Wireflow
 
 ### Dinsdag
 
-Ontwerpen: Schetsen
+Ontwerpen: Schetsen OBA
 
 ### Woensdag
 
+Bouwen: Node Setup
+
 ### Donderdag 
+
+Deeltaak: Break the web
 
 ### Vrijdag
