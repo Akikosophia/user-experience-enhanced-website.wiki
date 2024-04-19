@@ -18,7 +18,7 @@ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST AP
 
 Analyseren: De opdracht analyseren
 
-Ontwerpen: Schetsen
+### Ontwerpen: Schetsen
 ![IMG-20240415-WA0002](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/c92dc79f-98ef-4782-9613-2a3612d8fee6)
 
 
