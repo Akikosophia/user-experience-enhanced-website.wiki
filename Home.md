@@ -16,13 +16,11 @@ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST AP
 
 ### Maandag
 
-College: Core web vitals
+Analyseren: De opdracht analyseren
 
-Analyseren: Github
+Ontwerpen: Schetsen
+![IMG-20240415-WA0002](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/c92dc79f-98ef-4782-9613-2a3612d8fee6)
 
-Ontwerpen: UML diagram
-
-Ontwerpen: Wireflow
 
 ### Dinsdag
 
