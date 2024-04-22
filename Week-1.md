@@ -24,13 +24,21 @@ Analyseren: De opdracht analyseren
 
 ### Dinsdag
 
-Ontwerpen: Schetsen OBA
+### Ontwerpen: Schetsen OBA
 
 ### Woensdag
 
 Bouwen: Node Setup
 
 ### Donderdag 
+
+### Bouwen: Cumulative layout shift
+
+De huidige width en height van de afbeeldingen ophalen.
+
+[Bouwen ](https://github.com/Akikosophia/user-experience-enhanced-website/blob/96d91ef85b8da4ec22c29b6296b42abe3d0f5056/server.js#L37-L44)
+
+[Overzichtspagina ejs](https://github.com/Akikosophia/user-experience-enhanced-website/blob/96d91ef85b8da4ec22c29b6296b42abe3d0f5056/views/index.ejs#L19-L26)
 
 Deeltaak: Break the web
 
