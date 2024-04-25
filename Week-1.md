@@ -20,10 +20,12 @@ Analyseren: De opdracht analyseren
 
 ### Ontwerpen: Schetsen POST favorieten
 
-Uitleg: Het verschil met het posten van data met server side is dat de pagina moet herladen en met client side is dat niet nodig
+Uitleg: Voor client side js wil ik niet dat de pagina moet herladen zoals dat bij de server rendering wel gebeurd
 ![IMG-20240415-WA0002](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/c92dc79f-98ef-4782-9613-2a3612d8fee6)
 
 ### Ontwerpen: Schetsen POST favorieten
+
+
 
 ### Dinsdag
 
