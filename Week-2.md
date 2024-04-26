@@ -19,4 +19,6 @@
 
 ### Responsive images
 
+Ik heb de <picture> <source> toegevoegd
+
 ### Vrijdag 
