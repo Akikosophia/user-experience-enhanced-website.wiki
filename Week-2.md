@@ -1,5 +1,9 @@
 ### Maandag 22 april
 
+### Ontwerpen: Homepage schets
+
+### Bouwen: Homepage
+
 ### Dinsdag
 
 ### Woensdag
