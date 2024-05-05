@@ -19,6 +19,6 @@
 
 ### Responsive images
 
-Ik heb de <picture> <source> toegevoegd
+Ik heb de picture en source toegevoegd
 
 ### Vrijdag 
