@@ -8,7 +8,7 @@
 
 ### Ontwerpen: Homepage schets
 
-Hier heb ik een schets gemaakt van de verschillende devices van de homepage.
+Hier heb ik een schets gemaakt van de verschillende layouts voor de homepage.
 
 ![20240506_172137](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/01133e20-d1fe-467a-a761-fafe886cb3f0)
 
