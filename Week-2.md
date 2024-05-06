@@ -1,6 +1,16 @@
 ### Maandag 22 april
 
+###  lazy loading:
+
+* Wat is lazy loading
+* Wat doet Lazy loading
+* Waarom gebruiken we lazy loading
+
 ### Ontwerpen: Homepage schets
+
+Hier heb ik een schets gemaakt van de verschillende devices van de homepage.
+
+![20240506_172137](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/01133e20-d1fe-467a-a761-fafe886cb3f0)
 
 ### Bouwen: Homepage
 
@@ -24,6 +34,9 @@
 ### Responsive images
 
 Ik heb de picture en source toegevoegd
+
+* Wat zijn responsive images?
+* Waarom passen we de responsive images toe?
 
 [EJS: Responsive Images](https://github.com/Akikosophia/user-experience-enhanced-website/blob/f9a1e888a89e4426722c32c5aa55842c6f42435d/views/index.ejs#L23-L27)
 
