@@ -46,6 +46,10 @@ Bouwen: Node Setup
 
 ### Bouwen: Cumulative layout shift
 
+Wat is cumulative layout shift?
+Wat doet cumulative layout shift?
+Waarom gebruiken de cumulative layout shift
+
 De huidige width en height van de afbeeldingen ophalen.
 
 [Bouwen ](https://github.com/Akikosophia/user-experience-enhanced-website/blob/96d91ef85b8da4ec22c29b6296b42abe3d0f5056/server.js#L37-L44)
