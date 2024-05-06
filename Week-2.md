@@ -16,6 +16,8 @@ Hier heb ik een schets gemaakt van de verschillende layouts voor de homepage.
 
 ### Dinsdag
 
+Intro GSAP met Sanne
+
 ### Woensdag
 
 ### Donderdag 
