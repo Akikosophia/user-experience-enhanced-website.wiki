@@ -31,9 +31,6 @@ Uitleg: Voor client side js wil ik niet dat de pagina moet herladen zoals dat bi
 
 ![20240426_110242](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/b6fac116-5dda-4291-9349-84737015a2ea)
 
-### Ontwerpen: Schetsen Wireflow
-
-
 ### Dinsdag
 
 ### Ontwerpen: Schetsen OBA
