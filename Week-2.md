@@ -5,7 +5,7 @@
 * Wat doet Lazy loading?
 Lazy loading zorgt ervoor dat de afbeeldingen die niet zichtbaar zijn pas ingeladen worden wanneer de gebruiker daar naar toe scrolt.
 * Waarom gebruiken we lazy loading?
-Door dat de afbeeldingen niet allemaal in een keer getoond worden. Verbetert de snelheid van de website. 
+Door dat de afbeeldingen niet allemaal in een keer geladen en getoond worden. Verbetert de snelheid van de website. 
 
 
 ### Ontwerpen: Homepage schets
@@ -37,10 +37,10 @@ Intro GSAP met Sanne
 
 ### Responsive images
 
-Ik heb de picture en source toegevoegd
-
 * Wat zijn responsive images?
 * Waarom passen we de responsive images toe?
+
+Hier heb ik de picture en source toegevoegd
 
 [EJS: Responsive Images](https://github.com/Akikosophia/user-experience-enhanced-website/blob/f9a1e888a89e4426722c32c5aa55842c6f42435d/views/index.ejs#L23-L27)
 
