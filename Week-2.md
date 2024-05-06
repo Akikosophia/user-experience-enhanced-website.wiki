@@ -2,11 +2,11 @@
 
 ###  lazy loading:
 
-* Wat is lazy loading?
 * Wat doet Lazy loading?
-Het zorgt ervoor dat de afbeeldingen ingeladen worden op het moment dat je ze wilt zien
+Lazy loading zorgt ervoor dat de afbeeldingen die niet zichtbaar zijn pas ingeladen worden wanneer de gebruiker daar naar toe scrolt.
 * Waarom gebruiken we lazy loading?
-We gebruiken lazy loading voor een beter user experience
+Door dat de afbeeldingen niet allemaal in een keer getoond worden. Verbetert de snelheid van de website. 
+
 
 ### Ontwerpen: Homepage schets
 
