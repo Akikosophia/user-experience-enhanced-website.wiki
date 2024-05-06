@@ -26,14 +26,13 @@ Uitleg: Voor client side js wil ik niet dat de pagina moet herladen zoals dat bi
 ### Ontwerpen: Schetsen POST favorieten
 ![20240425_105339](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/6745a833-8bea-430a-821c-e5ee59f5ff07)
 
-### Ontwerpen: Schetsen 
-![20240425_125647](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/7a937210-3274-4dcd-9938-aeacf6dc3130)
-
-![20240426_110242](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/b6fac116-5dda-4291-9349-84737015a2ea)
-
 ### Dinsdag
 
 ### Ontwerpen: Schetsen OBA
+
+![20240425_125647](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/7a937210-3274-4dcd-9938-aeacf6dc3130)
+
+![20240426_110242](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/b6fac116-5dda-4291-9349-84737015a2ea)
 
 ### Woensdag
 
