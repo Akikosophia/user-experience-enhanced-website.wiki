@@ -42,11 +42,16 @@ Bouwen: Node Setup
 
 ### Bouwen: Cumulative layout shift
 
-Wat is cumulative layout shift?
-Wat doet cumulative layout shift?
-Waarom gebruiken de cumulative layout shift
+Wat is een Cumulative Layout Shift? 
+Cumulative layout shift is een metric die deel uitmaakt van Google's Core Web Vitals initiatief.
 
-De huidige width en height van de afbeeldingen ophalen.
+Wat doet cumulative layout shift?
+CLS berekent hoeveel dingen verschuiven tijdens het in laden van een pagina.
+
+Waarom gebruiken de cumulative layout shift?
+CLS wordt gebruikt om de gebruikerservaring op websites te verbeteren.
+
+Hier haal ik huidige width en height van de afbeeldingen op
 
 [Bouwen ](https://github.com/Akikosophia/user-experience-enhanced-website/blob/96d91ef85b8da4ec22c29b6296b42abe3d0f5056/server.js#L37-L44)
 
