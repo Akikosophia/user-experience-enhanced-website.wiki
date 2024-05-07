@@ -7,11 +7,16 @@ Hier heb ik een schets gemaakt van de verschillende layouts voor de homepage.
 
 ### Dinsdag
 
-Bouwen: Progressive enhancement carousel
+### Progressive enhancement carousel
 
-Bouwen: Code
+Hier heb ik een carousel gemaakt voor alle items van OBA.
 
+[CSS: Carousel](https://github.com/Akikosophia/user-experience-enhanced-website/blob/1e8061f3e3f56465199cf50689212650e345d4da/public/style.css#L243-L283)
 
+[EJS : Carousel](https://github.com/Akikosophia/user-experience-enhanced-website/blob/1e8061f3e3f56465199cf50689212650e345d4da/views/index.ejs#L46-L85)
+
+Hier heb ik ook de Progressive Enhancement gemaakt
+https://github.com/Akikosophia/progressive-enhancement/wiki/Progressive-enchancement#bouwen-coderen-carousel
 
 ### Woensdag
 ### Donderdag
