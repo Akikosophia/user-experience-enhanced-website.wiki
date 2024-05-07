@@ -26,7 +26,7 @@ Intro GSAP met Sanne
 
 ### Performance audit
 
-* Dit is de performance test van mijn website OBA
+* Dit is de performance test van mijn website OBA. Uit de test komt 84% performance.
 <img width="354" alt="Scherm­afbeelding 2024-04-25 om 16 02 13" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/7aae1a2a-821f-41d2-878f-1bb1362f56a7">
 
 <img width="350" alt="Scherm­afbeelding 2024-04-25 om 16 01 16" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/b3341892-ef9c-4289-aeb7-8becf7390741">
