@@ -65,6 +65,6 @@ Hier heb ik een lighthouse test gedaan. Er zijn alleen twee problemen die hier i
 
 <img width="920" alt="Scherm­afbeelding 2024-05-07 om 13 20 56" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/e18a6267-4f4e-44b5-8f59-aedb61c06bf2">
 
-
+### WCAG Audit
 
 
