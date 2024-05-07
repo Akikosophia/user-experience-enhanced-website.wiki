@@ -53,3 +53,10 @@ De huidige width en height van de afbeeldingen ophalen.
 [Overzichtspagina ejs](https://github.com/Akikosophia/user-experience-enhanced-website/blob/96d91ef85b8da4ec22c29b6296b42abe3d0f5056/views/index.ejs#L19-L26)
 
 ### Vrijdag
+
+### Lighthouse test 
+<img width="920" alt="Scherm­afbeelding 2024-05-07 om 13 20 56" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/e18a6267-4f4e-44b5-8f59-aedb61c06bf2">
+
+
+
+
