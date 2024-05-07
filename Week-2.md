@@ -43,6 +43,7 @@ Hier heb ik de picture en source toegevoegd
 
 [EJS: Responsive Images](https://github.com/Akikosophia/user-experience-enhanced-website/blob/f9a1e888a89e4426722c32c5aa55842c6f42435d/views/index.ejs#L23-L27)
 
+
 ### Vrijdag 
 
 We Love Web met Gwen Bogaert van [Antinomy Studio](https://antinomy.studio/)
