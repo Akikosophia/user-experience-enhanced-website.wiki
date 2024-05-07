@@ -16,6 +16,10 @@ Hier heb ik een schets gemaakt van de verschillende layouts voor de homepage.
 
 ### Bouwen: Homepage
 
+[EJS](https://github.com/Akikosophia/user-experience-enhanced-website/blob/1e8061f3e3f56465199cf50689212650e345d4da/views/home.ejs#L4-L33)
+
+[CSS](https://github.com/Akikosophia/user-experience-enhanced-website/blob/1e8061f3e3f56465199cf50689212650e345d4da/public/style.css#L85-L126)
+
 ### Dinsdag
 
 Intro GSAP met Sanne
