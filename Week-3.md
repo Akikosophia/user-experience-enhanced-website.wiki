@@ -9,6 +9,8 @@ Hier heb ik een schets gemaakt van de verschillende layouts voor de homepage.
 
 Bouwen: Progressive enhancement carousel
 
+Bouwen: Code
+
 
 
 ### Woensdag
