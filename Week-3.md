@@ -29,5 +29,16 @@ Hier heb ik ook de Progressive Enhancement gemaakt
 https://github.com/Akikosophia/progressive-enhancement/wiki/Progressive-enchancement#bouwen-coderen-carousel
 
 ### Woensdag
+
+### Lighthouse test performance
+<img width="1438" alt="Scherm­afbeelding 2024-05-08 om 11 25 00" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/ca91783e-6c46-4661-b634-62324412c21f">
+
+<img width="1434" alt="Scherm­afbeelding 2024-05-08 om 11 25 20" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/56fc2b62-2d28-463d-8a6d-a5ace58ae7af">
+
+<img width="1433" alt="Scherm­afbeelding 2024-05-08 om 11 26 37" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/1416badb-e720-4f3e-8141-26d13c42a1a6">
+
+<img width="1423" alt="Scherm­afbeelding 2024-05-08 om 11 27 00" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/2654cc90-8649-4f77-a995-18bb6d9842ee">
+
+
 ### Donderdag
 ### Vrijdag
