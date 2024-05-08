@@ -19,8 +19,10 @@ Door Progressive Enhancement toe te passen. Zorg je ervoor dat het voor iedereen
 
 Hier heb ik een carousel gemaakt voor alle items van OBA.
 
+### Bouwen
 [CSS: Carousel](https://github.com/Akikosophia/user-experience-enhanced-website/blob/1e8061f3e3f56465199cf50689212650e345d4da/public/style.css#L243-L283)
 
+### Bouwen
 [EJS : Carousel](https://github.com/Akikosophia/user-experience-enhanced-website/blob/1e8061f3e3f56465199cf50689212650e345d4da/views/index.ejs#L46-L85)
 
 Hier heb ik ook de Progressive Enhancement gemaakt
