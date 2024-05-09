@@ -15,8 +15,6 @@ Progressive Enhancement is een (coding) strategy waarmee je er voor kan zorgen d
 * Daarna voeg je CSS toe voor feedback voor de gebruiker en om de huisstijl toe te passen, de presentation layer.
 * Tot slot voeg je met CSS en JS extra enhancements toe om de User Experience te verbeteren.
 
-Door Progressive Enhancement toe te passen. Zorg je ervoor dat het voor iedereen toegankelijk is.
-
 Hier heb ik een carousel gemaakt voor alle items van OBA.
 
 ### Bouwen
