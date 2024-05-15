@@ -17,6 +17,11 @@ Progressive Enhancement is een (coding) strategy waarmee je er voor kan zorgen d
 
 Hier heb ik een carousel gemaakt voor alle items van OBA.
 
+
+## Ontwerpen: Breakdown schets
+
+![20240401_104911](https://github.com/Akikosophia/progressive-enhancement/assets/144008863/470a8e19-9790-49b3-bab3-1f933db8dd5c)
+
 ### Bouwen
 [CSS: Carousel](https://github.com/Akikosophia/user-experience-enhanced-website/blob/1e8061f3e3f56465199cf50689212650e345d4da/public/style.css#L243-L283)
 
