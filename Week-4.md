@@ -22,4 +22,8 @@ Hier zie je dat de afbeeldingen aangepast zijn naar avif of webp.
 
 ### Donderdag
 
+### Testen: Validator html
+<img width="1440" alt="Scherm­afbeelding 2024-05-16 om 12 43 23" src="https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/89adaa30-351f-4f04-95eb-6e506ac2e974">
+
+
 ### Vrijdag
