@@ -46,7 +46,7 @@ Hier heb ik de picture en source toegevoegd
 
 ### Vrijdag 
 
-We Love Web met Gwen Bogaert van [Antinomy Studio](https://antinomy.studio/)
+### We Love Web met Gwen Bogaert van [Antinomy Studio](https://antinomy.studio/)
 ![20240507_132936](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/b0472428-0030-4d70-9dcf-4e97e27997a0)
 ![20240507_132922](https://github.com/Akikosophia/user-experience-enhanced-website/assets/144008863/6277ca7d-2a96-4d5f-8a3f-f856b0aa12c2)
 
